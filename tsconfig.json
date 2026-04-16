@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+
+    "jsx": "react-jsx",
+
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+
+    /* ✅ Modern alias instead of baseUrl */
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+
+    /* ✅ Prevent TypeScript deprecation error */
+    "ignoreDeprecations": "6.0"
+  },
+
+  "include": ["src"],
+  "exclude": ["node_modules"]
+}
